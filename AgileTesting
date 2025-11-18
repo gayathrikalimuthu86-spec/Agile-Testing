@@ -1,0 +1,69 @@
+1. Scrum
+Scrum is a popular Agile framework used for managing and developing complex projects, especially in software development.
+
+Key Concepts of Scrum:
+
+  1. Iterative Approach:
+  2. Scrum Roles:
+- Product Owner, Scrum Master, Development Team.
+  3. Scrum Events:
+- Sprint Planning, Daily Scrum (Stand-up), Sprint Review, Sprint Retrospective
+  4. Artifacts:
+- Product Backlog, Sprint Backlog, Increment
+
+2.Kanban:
+    ==> Kanban is an Agile framework used to manage workflow and improve efficiency by visualizing tasks and limiting 
+work in progress (WIP).
+  Key Concepts of Kanban:
+1. Visual Workflow:
+2. Work In Progress (WIP) Limits:
+3. Continuous Delivery:
+4. Flexibility:
+Benenfits:
+--> Improves workflow visibility and team focus  
+--> Reduces bottlenecks  
+--> Enhances productivity and delivery speed  
+--> Great for maintenance, support, or ongoing projects
+
+3.Agile testing is most useful in situations where:
+
+  1. Requirements Change Frequently:
+- When the customer’s needs evolve, and the team must adapt quickly.
+- Agile allows testing to happen continuously alongside development.
+  2. Short & Fast Release Cycles:
+- Useful when the product needs to be released quickly with frequent updates.
+- Testing is integrated into every iteration (Sprint).
+  3. Close Collaboration is Possible:
+- Agile testing thrives where developers, testers, and business teams can communicate and work closely.
+  4. Need for Early and Continuous Feedback:
+- Agile enables early bug detection and feedback, improving overall product quality.
+  5. Projects Requiring Flexibility:
+- Perfect for dynamic environments where rigid processes don’t work well.
+
+4. TDD Cycle :
+
+1. Write a Test (Red):  
+   - Write a small test for a feature that doesn’t exist yet.
+   - The test will fail because the code isn’t written.
+
+2. Write Code (Green):  
+   - Write the minimum code required to make the test pass.
+
+3. Refactor:  
+   - Clean and optimize the code without changing behavior.
+   - Ensure the test still passes.
+Benefits of TDD:
+- Improves code quality and reliability
+- Catches bugs early in development
+- Encourages simple and focused code
+- Makes future changes safer with test coverage
+
+
+
+
+
+
+
+
+
+
